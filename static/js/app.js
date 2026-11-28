@@ -1972,7 +1972,8 @@ function contactPreview(c) {
   renderPollTemplates();
   syncTabs();
   try { new QRCode($('qrBox'), { text: BOOT.joinUrl, width: 128, height: 128, colorDark: '#0B3C5D', colorLight: '#ffffff' }); } catch (e) {}
-  $('qrUrl').textContent = BOOT.joinUrl.replace(/^https?:\/\//, '');
+  // Break a long address at the slash, not in the middle of a word.
+  $('qrUrl').innerHTML = esc(BOOT.joinUrl.replace(/^https?:\/\//, '')).replace(/\//g, '<wbr>/');
   $('speechLang').value = speechLangCode(); $('capLang').value = speechLangCode();
   var cm = null; try { cm = localStorage.getItem('bp_cmode'); } catch (e) {}
   renderQuick();

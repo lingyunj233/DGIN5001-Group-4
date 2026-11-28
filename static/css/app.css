@@ -69,7 +69,7 @@ a { color: var(--accent); }
 .qr-card { text-align: center; }
 .qr-box { display: inline-block; padding: 8px; background: #fff; border-radius: 10px; border: 1px solid var(--border); margin: 4px 0 8px; }
 .qr-box img, .qr-box canvas { display: block; }
-.qr-url { font-size: 11px; color: var(--text-muted); word-break: break-all; font-family: 'JetBrains Mono', monospace; }
+.qr-url { font-size: 11px; color: var(--text-muted); overflow-wrap: anywhere; font-family: 'JetBrains Mono', monospace; }
 .qr-note { font-size: 12px; color: var(--text-secondary); line-height: 1.45; }
 
 .sidebar-search { padding: 12px; }
@@ -1102,7 +1102,7 @@ body.big .mode-btn { min-height: 48px; }
 .ap-q { font-size: 14px; font-weight: 800; color: var(--text-primary); }
 .ap-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .ap-stepper { display: flex; align-items: center; gap: 8px; flex: 1 1 260px; min-width: 0; }
-.ap-stepper .ag-val { flex: 1; text-align: center; line-height: 1.25; }
+.ap-stepper .ag-val { flex: 1 1 0; min-width: 0; text-align: center; line-height: 1.25; white-space: normal; overflow-wrap: anywhere; }
 .ap-stepper .step-btn { flex: 0 0 40px; }
 body.big .ap-stepper .step-btn { flex-basis: 48px; }
 .ap-send { flex: 1 1 160px; }
